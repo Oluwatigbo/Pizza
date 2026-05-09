@@ -1,5 +1,7 @@
 # Pizza
 Web API Evidence
+
+
 (A)
  static PizzaService()
     {
@@ -38,6 +40,8 @@ Transfer-Encoding: chunked
 ]
 
 Sales Summary Function
+
+
 string GenerateSalesSummary(List<FileSalesResult> details)
 {
     var sb = new StringBuilder();
